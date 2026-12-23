@@ -1,0 +1,16 @@
+{
+  "name": "xii-script-v0-1",
+  "version": "0.1.0",
+  "private": true,
+  "description": "XII SCRIPT V0.1 key verification demo backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

@@ -1,105 +1,45 @@
 <!doctype html>
 <html lang="ms">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#090711">
-<title>XII SCRIPT V0.1</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090711"><title>XII SCRIPT V0.1</title>
 <style>
 :root{--bg:#090711;--panel:#151021;--line:#302344;--purple:#9b5cff;--muted:#aaa1ba;--white:#f7f2ff}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:radial-gradient(ellipse at 50% -20%,#38205d 0,transparent 48%),var(--bg);color:var(--white);font:16px/1.5 Arial,sans-serif}
-.wrap{max-width:980px;margin:auto;padding:24px 18px 56px}
-.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
-.logo{font-weight:900;letter-spacing:2px;font-size:22px}.logo span{color:var(--purple)}
-.tag{border:1px solid var(--line);border-radius:99px;padding:6px 11px;color:#d9c5ff;font-size:12px;white-space:nowrap}
-.hero{text-align:center;padding:70px 12px 42px}
-.eyebrow{color:#c7a5ff;text-transform:uppercase;letter-spacing:3px;font-size:12px;font-weight:bold}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#38205d 0,transparent 48%),var(--bg);color:var(--white);font:16px/1.5 Arial,sans-serif}
+.wrap{max-width:980px;margin:auto;padding:24px 18px 56px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.logo{font-weight:900;letter-spacing:2px;font-size:22px}.logo span{color:var(--purple)}.tag{border:1px solid var(--line);border-radius:99px;padding:6px 11px;color:#d9c5ff;font-size:12px}
+.hero{text-align:center;padding:65px 12px 38px}.eyebrow{color:#c7a5ff;text-transform:uppercase;letter-spacing:3px;font-size:12px;font-weight:bold}
 h1{font-size:clamp(42px,9vw,76px);line-height:1;margin:15px 0;background:linear-gradient(90deg,#fff,#c9a5ff,#8d4cff);-webkit-background-clip:text;background-clip:text;color:transparent}
-.sub{max-width:590px;margin:0 auto;color:var(--muted)}
-.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:26px}
+.sub{max-width:590px;margin:0 auto;color:var(--muted)}.actions,.form{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:18px}
 button{border:0;border-radius:12px;padding:13px 19px;font-weight:bold;cursor:pointer;background:linear-gradient(110deg,#8b45f5,#bd7cff);color:white}
-button.secondary{background:#211833;border:1px solid var(--line)}
-button:focus-visible,input:focus-visible{outline:2px solid #c084fc;outline-offset:3px}
-button:hover{filter:brightness(1.12)}
-section{margin-top:30px}
-.section-title{font-size:23px;margin:0 0 12px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-top:18px}
+button.secondary{background:#211833;border:1px solid var(--line)}button:hover{filter:brightness(1.12)}
+section{margin-top:25px}.section-title{font-size:23px;margin:0 0 12px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-top:18px}
 .card{background:linear-gradient(145deg,#191228,#100d19);border:1px solid var(--line);border-radius:18px;padding:20px}
 .card h3{margin:0 0 7px}.card p{margin:0;color:var(--muted);font-size:14px}
-.form{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
 .form input{flex:1;min-width:190px;background:#0c0913;color:white;border:1px solid var(--line);border-radius:11px;padding:13px}
-.notice{color:var(--muted);font-size:13px;margin-top:12px}
-.result{margin-top:12px;padding:12px;border-radius:10px;background:#211833;color:#d9c5ff;display:none;overflow-wrap:anywhere}
+.notice{color:var(--muted);font-size:13px;margin-top:12px}.result{margin-top:12px;padding:12px;border-radius:10px;background:#211833;color:#d9c5ff;display:none;overflow-wrap:anywhere}
 footer{margin-top:46px;border-top:1px solid var(--line);padding-top:20px;text-align:center;color:var(--muted);font-size:12px}
-@media(max-width:520px){.wrap{padding:18px 14px 42px}.hero{padding-top:58px}.tag{font-size:10px}.form button{width:100%}}
-</style>
-</head>
-<body>
-<div class="wrap">
-  <header class="top">
-    <div class="logo">XII <span>SCRIPT</span></div>
-    <div class="tag">BLOX FRUITS · V0.1</div>
-  </header>
-  <main>
-    <div class="hero">
-      <div class="eyebrow">Welcome to</div>
-      <h1>XII SCRIPT</h1>
-      <p class="sub">Portal rasmi projek XII SCRIPT. Versi permulaan untuk paparan laman, demo key dan ujian antaramuka.</p>
-      <div class="actions">
-        <button onclick="document.querySelector('#getkey').scrollIntoView({behavior:'smooth'})">GET KEY</button>
-        <button class="secondary" onclick="document.querySelector('#verify').scrollIntoView({behavior:'smooth'})">VERIFY KEY</button>
-      </div>
-    </div>
-
-    <section>
-      <h2 class="section-title">Project Features</h2>
-      <div class="grid">
-        <article class="card"><h3>🔑 Key System</h3><p>Demo aliran key untuk menguji reka bentuk dan pengalaman pengguna.</p></article>
-        <article class="card"><h3>🛡️ Verification</h3><p>Semakan demo di halaman ini. Pengesahan sebenar memerlukan server.</p></article>
-        <article class="card"><h3>⚙️ Admin Panel</h3><p>Ruang modul admin dirancang untuk pembangunan seterusnya.</p></article>
-      </div>
-    </section>
-
-    <section id="getkey" class="card">
-      <h2 class="section-title">Get Key</h2>
-      <p class="sub" style="margin:0">Jana key demo untuk menguji fungsi paparan. Key ini bukan akses sebenar.</p>
-      <div class="form"><button onclick="showDemo()">GENERATE DEMO KEY</button></div>
-      <div id="generated" class="result" role="status" aria-live="polite"></div>
-    </section>
-
-    <section id="verify" class="card">
-      <h2 class="section-title">Verify Key</h2>
-      <p class="sub" style="margin:0">Masukkan key demo yang dijana di atas.</p>
-      <div class="form">
-        <input id="keyInput" placeholder="Masukkan demo key" autocomplete="off" aria-label="Demo key">
-        <button onclick="verifyDemo()">VERIFY</button>
-      </div>
-      <div id="verifyResult" class="result" role="status" aria-live="polite"></div>
-      <p class="notice">Nota: V0.1 ialah prototaip front-end. Key demo disimpan dalam sesi halaman sahaja. Ia tidak menyambung ke server, tidak menjalankan kod dalam Roblox dan tidak memberikan kelebihan dalam Blox Fruits.</p>
-    </section>
-  </main>
-  <footer>© 2026 XII SCRIPT · Fan-made project, not affiliated with Roblox or Blox Fruits.</footer>
-</div>
+@media(max-width:520px){.wrap{padding:18px 14px 42px}.hero{padding-top:52px}.form button{width:100%}}
+</style></head>
+<body><div class="wrap">
+<header class="top"><div class="logo">XII <span>SCRIPT</span></div><div class="tag">BLOX FRUITS · V0.1</div></header>
+<main><div class="hero"><div class="eyebrow">Welcome to</div><h1>XII SCRIPT</h1>
+<p class="sub">Portal projek XII SCRIPT. Sistem ini menguji pengeluaran dan pengesahan akses untuk tool atau projek milik sendiri yang dibenarkan.</p>
+<div class="actions"><button onclick="document.querySelector('#admin').scrollIntoView({behavior:'smooth'})">ADMIN KEY</button><button class="secondary" onclick="document.querySelector('#verify').scrollIntoView({behavior:'smooth'})">VERIFY KEY</button></div></div>
+<section><h2 class="section-title">Project Features</h2><div class="grid">
+<article class="card"><h3>🔑 Key System</h3><p>Admin boleh keluarkan key akses melalui token rahsia.</p></article>
+<article class="card"><h3>🛡️ Server Verification</h3><p>Key disahkan di server, bukan sekadar semakan dalam browser.</p></article>
+<article class="card"><h3>⚙️ V0.1</h3><p>Versi ujian asas. Belum disambungkan kepada executor atau permainan.</p></article>
+</div></section>
+<section id="admin" class="card"><h2 class="section-title">Admin — Generate Key</h2><p class="sub" style="margin:0">Bahagian ini untuk pemilik laman sahaja. Jangan kongsi Admin Secret.</p>
+<div class="form"><input id="adminSecret" type="password" placeholder="Admin Secret"><button onclick="createKey()">GENERATE KEY</button></div><div id="generated" class="result" role="status" aria-live="polite"></div></section>
+<section id="verify" class="card"><h2 class="section-title">Verify Key</h2><p class="sub" style="margin:0">Masukkan key yang dikeluarkan oleh admin.</p>
+<div class="form"><input id="keyInput" placeholder="Masukkan key" autocomplete="off"><button onclick="verifyKey()">VERIFY</button></div><div id="verifyResult" class="result" role="status" aria-live="polite"></div>
+<p class="notice">Nota: Ini sistem akses untuk projek/tool milik sendiri yang dibenarkan. Ia tidak menjalankan kod dalam Roblox dan tidak memberi kelebihan dalam Blox Fruits.</p></section>
+</main><footer>© 2026 XII SCRIPT · Fan-made project, not affiliated with Roblox or Blox Fruits.</footer></div>
 <script>
-let demoKey = "";
-function showDemo(){
-  const chars = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
-  demoKey = "XII-" + Array.from({length:8},()=>chars[Math.floor(Math.random()*chars.length)]).join("");
-  const box = document.getElementById("generated");
-  box.style.display = "block";
-  box.textContent = "Demo key: " + demoKey;
-  document.getElementById("keyInput").value = demoKey;
-}
-function verifyDemo(){
-  const value = document.getElementById("keyInput").value.trim().toUpperCase();
-  const box = document.getElementById("verifyResult");
-  box.style.display = "block";
-  box.textContent = (demoKey && value === demoKey)
-    ? "Demo key sepadan. Ujian paparan berjaya!"
-    : "Key tidak sepadan atau belum dijana. Jana demo key dahulu.";
-}
-</script>
-</body>
-</html>
+async function api(path, body){const r=await fetch(path,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});let d={};try{d=await r.json()}catch{}if(!r.ok)throw new Error(d.error||"Permintaan gagal.");return d}
+function show(id,msg){const e=document.getElementById(id);e.style.display="block";e.textContent=msg}
+async function createKey(){try{const secret=document.getElementById("adminSecret").value;const d=await api("/api/admin/create-key",{secret});document.getElementById("keyInput").value=d.key;show("generated","Key berjaya dijana: "+d.key+" (sah 30 minit).");}catch(e){show("generated",e.message)}}
+async function verifyKey(){try{const key=document.getElementById("keyInput").value.trim();const d=await api("/api/verify",{key});show("verifyResult",d.valid?"Key sah. Akses disahkan.":"Key tidak sah.");}catch(e){show("verifyResult",e.message)}}
+</script></body></html>
