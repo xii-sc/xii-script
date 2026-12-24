@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>XII SCRIPT V0.1</title>
+<style>
+body {
+  background:#090711;
+  color:white;
+  font-family:Arial,sans-serif;
+  text-align:center;
+  padding:35px 15px;
+}
+h1 {color:#ad75ff;font-size:38px}
+.box {
+  background:#191226;
+  border:1px solid #7544a8;
+  border-radius:15px;
+  padding:22px;
+  margin:20px auto;
+  max-width:420px;
+}
+input,button {
+  box-sizing:border-box;
+  width:100%;
+  padding:14px;
+  margin-top:12px;
+  border-radius:9px;
+}
+input {
+  background:#090711;
+  color:white;
+  border:1px solid #7544a8;
+}
+button {
+  background:#873ee0;
+  color:white;
+  border:0;
+  font-weight:bold;
+}
+#result {color:#c9a5ff;margin-top:15px}
+</style>
+</head>
+<body>
+<h1>XII SCRIPT</h1>
+<p>Version V0.1 — Demo Key System</p>
+
+<div class="box">
+<h2>VERIFY KEY</h2>
+<input id="key" placeholder="Masukkan key">
+<button onclick="verifyKey()">VERIFY</button>
+<div id="result"></div>
+</div>
+
+<script>
+async function verifyKey() {
+ const result = document.getElementById("result");
+ result.textContent = "Checking...";
+ try {
+  const response = await fetch("/api/verify", {
+   method:"POST",
+   headers:{"Content-Type":"application/json"},
+   body:JSON.stringify({
+    key:document.getElementById("key").value
+   })
+  });
+  const data = await response.json();
+  result.textContent = data.message;
+ } catch(e) {
+  result.textContent = "Server error.";
+ }
+}
+</script>
+</body>
+</html>
